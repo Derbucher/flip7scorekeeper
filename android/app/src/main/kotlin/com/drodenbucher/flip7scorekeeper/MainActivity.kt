@@ -1,4 +1,4 @@
-package com.flip7.flip7score
+package com.drodenbucher.flip7scorekeeper
 
 import io.flutter.embedding.android.FlutterActivity
 
